@@ -29,7 +29,7 @@ function Contact() {
     emailjs
       .sendForm(
         "service_mkjrjyp",
-        "template_li5zdeq",
+        "template_yutovkd",
         e.target,
         {
           publicKey: "_WgZhn1NzggSPGWvl",
